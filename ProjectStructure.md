@@ -1,5 +1,6 @@
 # Project Structure
 
+```
 📦go_killprocessbywebserver
  ┣ 📂middlewares
  ┃ ┗ 📜middlewares.go
@@ -13,17 +14,18 @@
  ┣ 📜go.mod
  ┣ 📜go.sum
  ┗ 📜main.go
+```
 
 ## Package Middlewares
-To easily set headers of request in routes
+- To easily set headers of request in routes
 
 ## Package Responses
-Methods to return formatted message
+- Methods to return formatted message
 
 ## Package Server
-Controllers.go: Receive http request and process them.
-Routes.go: Http Routes of app.
-Server.go: Define the Server object and contains the mains function execution of server
+- Controllers.go: Receive http request and process them.
+- Routes.go: Http Routes of app.
+- Server.go: Define the Server object and contains the mains function execution of server
 
 ## main.og
-Main of the app
+- Main of the app
